@@ -1,0 +1,248 @@
+
+:root {
+    --primary-color: #0B1F3A;
+    --secondary-color: #163E70;
+    --accent-color: #4A90E2;
+    --light-blue: #DCEEFF;
+    --background-color: #F5F9FF;
+    --section-bg: #EAF3FC;
+    --text-color: #172B45;
+    --white: #FFFFFF;
+    --border-color: #D5E3F0;
+    --border-radius: 12px;
+    --transition: 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+/* Navbar */
+
+.navbar {
+    background-color: var(--white);
+    padding: 18px 0;
+    box-shadow: 0 2px 12px rgba(11, 31, 58, 0.06);
+}
+
+.navbar-brand {
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 23px;
+}
+
+.navbar-brand i {
+    color: var(--accent-color);
+}
+
+.nav-link {
+    color: var(--text-color);
+    margin: 0 8px;
+    font-weight: 500;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--accent-color);
+}
+
+.appointment-btn {
+    background-color: var(--accent-color);
+    color: var(--white);
+    padding: 12px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: var(--transition);
+    display: inline-block;
+}
+
+.appointment-btn:hover {
+    background-color: var(--primary-color);
+    color: var(--white);
+    transform: translateY(-3px);
+}
+
+/* Page Heading */
+
+.page-heading {
+    background-color: var(--section-bg);
+    padding: 55px 0;
+}
+
+.page-heading p {
+    color: #61758B;
+    margin-bottom: 12px;
+}
+
+.page-heading a {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+
+.page-heading h1 {
+    color: var(--primary-color);
+    font-size: 42px;
+    font-weight: 700;
+}
+
+/* Main Service */
+
+.service-detail {
+    padding: 85px 0;
+}
+
+.section-tag {
+    color: var(--accent-color);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.service-detail h2 {
+    color: var(--primary-color);
+    font-size: 38px;
+    font-weight: 700;
+    margin: 18px 0;
+}
+
+.service-description {
+    line-height: 1.8;
+    color: #61758B;
+    margin-bottom: 25px;
+}
+
+.service-detail h5 {
+    color: var(--primary-color);
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.benefits-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.benefits-list li {
+    margin-bottom: 14px;
+    color: var(--text-color);
+}
+
+.benefits-list i {
+    color: var(--accent-color);
+    margin-right: 10px;
+}
+
+/* Image */
+
+.service-image {
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+    border-radius: 18px;
+    background-color: var(--light-blue);
+}
+
+.service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: var(--transition);
+}
+
+.service-image:hover img {
+    transform: scale(1.04);
+}
+
+/* Why Choose Us */
+
+.why-section {
+    padding: 80px 0;
+    background-color: var(--section-bg);
+}
+
+.why-section h2 {
+    color: var(--primary-color);
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+.feature-card {
+    background-color: var(--white);
+    padding: 35px 20px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    height: 100%;
+    transition: var(--transition);
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(11, 31, 58, 0.08);
+}
+
+.feature-card i {
+    font-size: 35px;
+    color: var(--accent-color);
+}
+
+.feature-card h5 {
+    color: var(--primary-color);
+    margin: 18px 0 10px;
+    font-weight: 700;
+}
+
+.feature-card p {
+    color: #61758B;
+    margin-bottom: 0;
+}
+
+/* Footer */
+
+.main-footer {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 40px 0 20px;
+}
+
+.main-footer h4 {
+    font-weight: 700;
+}
+
+.main-footer p {
+    color: #DCEEFF;
+}
+
+.copyright {
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .page-heading h1 {
+        font-size: 32px;
+    }
+
+    .service-detail {
+        padding: 55px 0;
+    }
+
+    .service-detail h2 {
+        font-size: 30px;
+    }
+
+    .service-image {
+        height: 300px;
+    }
+}

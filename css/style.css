@@ -1,0 +1,74 @@
+/* NAVBAR */
+
+.navbar {
+    background: var(--primary-color);
+    padding: 15px 0;
+}
+
+.logo {
+    color: var(--white) !important;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--accent-color);
+}
+
+.img-logo {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.navbar .nav-link {
+    color: var(--white);
+    font-weight: 500;
+    margin: 0 10px;
+    transition: var(--transition);
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--accent-color);
+}
+
+.appointment-btn {
+    background: var(--accent-color);
+    color: var(--white);
+    padding: 12px 20px;
+    font-weight: 600;
+    border-radius: var(--border-radius);
+    transition: var(--transition);
+}
+
+.appointment-btn:hover {
+    background: var(--light-blue);
+    color: var(--primary-color);
+}
+
+.navbar-toggler {
+    border-color: var(--accent-color);
+}
+
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.3);
+}
+
+/* MOBILE */
+
+@media (max-width: 991px) {
+    .navbar-nav {
+        padding: 15px 0;
+    }
+
+    .navbar .nav-link {
+        margin: 5px 0;
+    }
+
+    .appointment-btn {
+        display: inline-block;
+        margin-bottom: 10px;
+    }
+}
