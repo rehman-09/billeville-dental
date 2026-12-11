@@ -1,82 +1,375 @@
-<!doctype html>
-<html lang="en" data-bs-theme="dark">
+<!DOCTYPE html>
+<html lang="en" data-theme="brown">
 
 <head>
-    <title>Home | BelleVille</title>
-    <!-- Required meta tags -->
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-
-    <!-- Bootstrap CSS v5.3.8 -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-        crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="./css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belleville Dental | Your Smile, Our Care</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Outfit:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
-            <div class="container-fluid px-lg-5">
-
-                <!-- Logo -->
-                <a class="navbar-brand logo d-flex align-items-center" href="index.html">
-                    <img src="./images/loader-img.png" alt="Logo" class="img-logo me-2">
-                    BELLEVILLE <span class="ms-1">DENTAL</span>
-                </a>
-
-                <!-- Hamburger -->
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
-                    aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
-
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-
-                <!-- Navigation Links -->
-                <div class="collapse navbar-collapse" id="navbarContent">
-
-                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="index.html">Home</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link " href="services.html">Services</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="doctors.html">Our Doctors</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="about.html">About Us</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="contact.html">Contact</a>
-                        </li>
-
-                    </ul>
-
-                    <a href="#" class="btn appointment-btn">
-                        Book Appointment
-                    </a>
-
-                </div>
+    <header class="header-center">
+        <div class="logo-center">
+            <div class="logo-icon">🦷</div>
+            <div><b>BELLEVILLE</b><span>DENTAL</span>
+                <p class="tagline">— Your Smile, Our Care —</p>
             </div>
-        </nav>
+        </div>
+        <nav class="nav-center"><a href="#professional">Professional</a><a href="#patient">Patient</a><a
+                href="#research">Research</a><a href="#products">Products</a><a href="#smile-lab">Smile Lab</a><a
+                href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+        <div class="header-actions">
+            <div class="theme-dots"><button class="dot brown-dot" onclick="setTheme('brown')"></button><button
+                    class="dot green-dot" onclick="setTheme('green')"></button><button class="dot blue-dot"
+                    onclick="setTheme('blue')"></button></div><button onclick="toggleDark()"
+                class="icon-btn">🌙</button><a href="#products" class="btn">🛒 Cart (<span id="cartCount">0</span>)</a>
+        </div>
     </header>
 
-    <main></main>
-    <footer>
-        <!-- place footer here -->
-    </footer>
-    <!-- Bootstrap JavaScript Bundle (includes Popper) -->
+    <!-- HERO - PURANA WALA PYARA -->
+    <div class="hero">
+        <div><span class="hero-badge">✦ Trusted Dental Care Since 2010</span>
+            <h1>Healthy Smile,<br><i>Beautiful Life.</i></h1>
+            <p>Professional education, patient care, latest research & premium dental products — all in one place.</p><a
+                href="#products" class="btn">Explore Products →</a><a href="#smile-lab" class="btn btn-outline">Try
+                Smile Lab 🦷</a>
+            <div class="stats">
+                <div><b><span class="counter" data-target="5000">0</span>+</b><span>Happy Patients</span></div>
+                <div><b><span class="counter" data-target="120">0</span>+</b><span>Courses</span></div>
+                <div><b><span class="counter" data-target="50">0</span>+</b><span>Products</span></div>
+            </div>
+        </div>
+        <img class="hero-img" src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=900"
+            alt="Modern Dental Clinic and Laboratory" loading="lazy">
 
+    </div>
+    </div>
+
+    <!-- SMILE LAB - NEUTRAL SMILE BUDDY -->
+    <section id="smile-lab" class="reveal">
+        <h2>✨ Interactive Smile Lab</h2>
+        <p class="sub">Meet Smile Buddy - Our Animated Mascot! Press a button, see the tooth change.</p>
+        <div class="smile-lab">
+            <div class="girl-box">
+                <div class="buddy-stage">
+                    <div class="buddy" id="buddy">
+                        <div class="buddy-face"><span class="eye">•</span><span class="eye">•</span><span
+                                class="smile">‿</span></div>
+                        <div class="buddy-body">🦷</div>
+                    </div>
+                    <div class="floating-teeth"><span>✨</span><span>🪥</span><span>💖</span><span>🦷</span></div>
+                </div>
+                <div class="speech" id="speech">Hi! I am Smile Buddy! I represent Belleville Dental. Choose a tooth
+                    model below!</div>
+                <div class="tooth-model" id="toothModel">🦷</div>
+                <h3 id="modelTitle">Healthy Tooth</h3>
+                <p id="modelDesc">Brush twice a day, your teeth will stay shining like this.</p>
+                <div class="buddy-tip"><b>Tip:</b> <span id="buddyTip">Brush for 2 minutes, morning & night.</span>
+                </div>
+            </div>
+            <div class="model-btns">
+                <button class="model-btn active" onclick="changeModel('healthy',this)"><span class="m-emoji">🦷</span>
+                    <div><b>Healthy Tooth</b><small>Daily Care</small></div><span class="arrow">→</span>
+                </button>
+                <button class="model-btn" onclick="changeModel('cavity',this)"><span class="m-emoji">🤎</span>
+                    <div><b>Cavity Tooth</b><small>Treatment Needed</small></div><span class="arrow">→</span>
+                </button>
+                <button class="model-btn" onclick="changeModel('braces',this)"><span class="m-emoji">😁</span>
+                    <div><b>Braces Smile</b><small>Straight Teeth</small></div><span class="arrow">→</span>
+                </button>
+                <button class="model-btn" onclick="changeModel('whitening',this)"><span class="m-emoji">✨</span>
+                    <div><b>Whitening</b><small>Shiny Smile</small></div><span class="arrow">→</span>
+                </button>
+                <button class="model-btn" onclick="changeModel('kids',this)"><span class="m-emoji">👶</span>
+                    <div><b>Kids Tooth</b><small>For Children</small></div><span class="arrow">→</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROFESSIONAL -->
+    <section id="professional" class="reveal">
+        <h2>Professional Education</h2>
+        <p class="sub">For Dentists, Faculty & Students</p>
+        <div class="grid">
+            <div class="card">
+                <div class="card-icon">📚</div>
+                <h3>Courses</h3>
+                <p>Implantology, Cosmetic Dentistry, Orthodontics & Advanced Courses.</p><span class="card-tag">View
+                    Courses →</span>
+            </div>
+            <div class="card">
+                <div class="card-icon">📄</div>
+                <h3>Help Documents</h3>
+                <p>Clinical guides, manuals & step-by-step documentation.</p><span class="card-tag">Download →</span>
+            </div>
+            <div class="card">
+                <div class="card-icon">👨‍🏫</div>
+                <h3>Faculty Resources</h3>
+                <p>Lecture slides, teaching material & presentations.</p><span class="card-tag">Explore →</span>
+            </div>
+            <div class="card">
+                <div class="card-icon">🎓</div>
+                <h3>Student Resources</h3>
+                <p>Notes, lectures, videos & exam preparation.</p><span class="card-tag">Explore →</span>
+            </div>
+            <div class="card">
+                <div class="card-icon">💡</div>
+                <h3>Case Studies</h3>
+                <p>Real patient cases, before/after & treatment outcomes.</p><span class="card-tag">Read Cases →</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PATIENT -->
+    <section id="patient" class="reveal white">
+        <h2>Patient Education</h2>
+        <p class="sub">General information for patients</p>
+        <div class="grid">
+            <div class="card">
+                <div class="card-icon">🪥</div>
+                <h3>Daily Oral Care</h3>
+                <p>Correct method of Brush, Floss & Mouthwash.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🔍</div>
+                <h3>Common Dental Issues</h3>
+                <p>Cavity, Sensitivity, Gum Problems & Solutions.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">👶</div>
+                <h3>Kids Dental Care</h3>
+                <p>Tips to protect children's teeth.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">✨</div>
+                <h3>Whitening Guide</h3>
+                <p>Safe whitening & smile care tips.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESEARCH + VIDEOS -->
+    <section id="research" class="reveal">
+        <h2>Research & Media Library</h2>
+        <p class="sub">Latest Research, Documents & Videos</p>
+        <div class="grid">
+            <div class="card">
+                <h3>🔬 Latest Research</h3>
+                <p>New advancements in implant technology 2026.</p>
+            </div>
+            <div class="card">
+                <h3>📑 Research Documents</h3>
+                <p>Download published papers & reports.</p>
+            </div>
+            <div class="card">
+                <h3>🎥 Video Library</h3>
+                <p>Watch expert procedures & tutorials.</p>
+            </div>
+        </div>
+        <div class="video-grid">
+            <div class="video-card"><iframe src="https://www.youtube.com/embed/5Z2mR7Oq6L0" allowfullscreen></iframe>
+                <h4>How To Brush Correctly</h4>
+            </div>
+            <div class="video-card"><iframe src="https://www.youtube.com/embed/7YV8B4vKkUo" allowfullscreen></iframe>
+                <h4>Dental Care For Kids</h4>
+            </div>
+            <div class="video-card"><iframe src="https://www.youtube.com/embed/9QZ5y6R3r5Y" allowfullscreen></iframe>
+                <h4>Whitening Process</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="products" class="reveal white">
+        <h2>Our Products</h2>
+        <p class="sub">As per requirement - Filter + Search + Rating</p>
+        <div class="search-box"><input type="text" id="searchInput" placeholder="Search products..."
+                onkeyup="searchProduct()"><button>🔍</button></div>
+        <div class="filter"><button class="active" onclick="filterP('all',this)">All</button><button
+                onclick="filterP('toothpaste',this)">Toothpastes</button><button
+                onclick="filterP('brush',this)">Brushes</button><button onclick="filterP('kids',this)">Kids
+                Products</button><button onclick="filterP('electric',this)">Electrical Accessories</button></div>
+        <div class="grid" id="productGrid">
+            <div class="product pro-card" data-cat="toothpaste" data-name="whitening toothpaste">
+                <div class="pro-img bg-1"><img src="./img/Colgate Max White Ultimate Radiance Toothpaste 75ml UK.jpg"
+                        alt=""><span class="badge">Best Seller</span></div>
+                <div class="pro-body">
+                    <h4>Whitening Toothpaste</h4>
+                    <p>Toothpaste • 100ml</p>
+                    <div class="stars" onclick="rateProduct(this)">★★★★★ <span>(120) Click to Rate</span></div>
+                    <div class="price">Rs. 850 <del>Rs. 1,100</del></div><button class="btn" onclick="addCart(this)">Add
+                        to Cart</button>
+                </div>
+            </div>
+            <div class="product pro-card" data-cat="toothpaste" data-name="sensitive toothpaste">
+                <div class="pro-img bg-2"><img
+                        src="./img/SHRYSKE Fresh Breath Tandpasta met Munt 120g Dagelijkse Mondverzorging 7,5% nHAP Hydroxyapatiet.jpeg"
+                        alt=""><span class="badge">For Sensitive</span>
+                </div>
+                <div class="pro-body">
+                    <h4>Sensitive Toothpaste</h4>
+                    <p>Toothpaste • 100ml</p>
+                    <div class="stars" onclick="rateProduct(this)">★★★★☆ <span>(90)</span></div>
+                    <div class="price">Rs. 950</div><button class="btn" onclick="addCart(this)">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product pro-card" data-cat="brush" data-name="soft bristle brush">
+                <div class="pro-img bg-3"><img src="./img/Toothbrush.jpeg" alt=""><span class="badge">New</span></div>
+                <div class="pro-body">
+                    <h4>Soft Bristle Brush</h4>
+                    <p>Brush • Pack of 2</p>
+                    <div class="stars" onclick="rateProduct(this)">★★★★☆ <span>(85)</span></div>
+                    <div class="price">Rs. 550</div><button class="btn" onclick="addCart(this)">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product pro-card" data-cat="brush" data-name="bamboo brush">
+                <div class="pro-img bg-4"><img src="./img/Eco-Friendly Bamboo Toothbrush 🌿 _ Bambelle.jpeg"
+                        alt=""><span class="badge">Eco</span></div>
+                <div class="pro-body">
+                    <h4>Bamboo Brush</h4>
+                    <p>Brush • Eco Friendly</p>
+                    <div class="stars" onclick="rateProduct(this)">★★★★★ <span>(70)</span></div>
+                    <div class="price">Rs. 650</div><button class="btn" onclick="addCart(this)">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product pro-card" data-cat="kids" data-name="kids fruit toothpaste">
+                <div class="pro-img bg-5"><img
+                        src="./img/WakenKids Watermelon Toothpaste – Make Brushing Time Fun! 🪥🍉.jpeg" alt=""><span
+                        class="badge">Kids Love</span></div>
+                <div class="pro-body">
+                    <h4>Kids Fruit Toothpaste</h4>
+                    <p>Kids • 75ml</p>
+                    <div class="stars" onclick="rateProduct(this)">★★★★★ <span>(200)</span></div>
+                    <div class="price">Rs. 650</div><button class="btn" onclick="addCart(this)">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product pro-card" data-cat="kids" data-name="kids cartoon brush">
+                <div class="pro-img bg-6"><img src="./img/Stylish 3D Toothbrush Icon with Toothpaste Design.jpeg"
+                        alt=""><span class="badge">Fun</span></div>
+                <div class="pro-body">
+                    <h4>Kids Cartoon Brush</h4>
+                    <p>Kids • Soft Bristle</p>
+                    <div class="stars" onclick="rateProduct(this)">★★★★☆ <span>(150)</span></div>
+                    <div class="price">Rs. 450</div><button class="btn" onclick="addCart(this)">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product pro-card" data-cat="electric" data-name="electric toothbrush">
+                <div class="pro-img bg-7"><img src="./img/Elektrische Zahnbürste mit 3 Putzmodi.jpeg" alt=""><span
+                        class="badge">Premium</span></div>
+                <div class="pro-body">
+                    <h4>Electric Toothbrush</h4>
+                    <p>Electrical • Rechargeable</p>
+                    <div class="stars" onclick="rateProduct(this)">★★★★☆ <span>(95)</span></div>
+                    <div class="price">Rs. 4,500</div><button class="btn" onclick="addCart(this)">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product pro-card" data-cat="electric" data-name="water flosser">
+                <div class="pro-img bg-8"><img src="./img/Oral 4 in 1 Water Flosser.jpeg" alt=""><span
+                        class="badge">Pro</span></div>
+                <div class="pro-body">
+                    <h4>Water Flosser</h4>
+                    <p>Electrical • Portable</p>
+                    <div class="stars" onclick="rateProduct(this)">★★★★★ <span>(110)</span></div>
+                    <div class="price">Rs. 6,500</div><button class="btn" onclick="addCart(this)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="reveal">
+        <h2>Gallery</h2>
+        <p class="sub">Our Clinic, Smiles & Care</p>
+        <div class="gallery">
+            <div class="gal-item g1">
+                <img src="./gallery_imgs/Beautiful White Teeth & Perfect Smile Aesthetic 🤍 Beauty Vision Board.jpeg"
+                    alt="">
+                <p>Happy Smile</p>
+            </div>
+            <div class="gal-item g2">
+                <img src="./gallery_imgs/download (1).jpeg alt="">
+
+                <p>Healthy Teeth</p>    
+            </div>
+            <div class=" gal-item g3"><img
+                    src="./gallery_imgs/Dental Practice Design, Build & Servicing _ DecaDent.jpeg" alt="">
+                <p>Our Clinic</p>
+            </div>
+            <div class="gal-item g4">
+                <img src="./gallery_imgs/Teeth whitening price in Karachi _ laser teeth whitening.jpeg" alt="">
+                <p>Whitening Result</p>
+            </div>
+            <div class="gal-item g5">
+                <img src="./gallery_imgs/Full Mouth Reconstruction Treatment Dr_ Hileri Mori Pune.jpeg" alt="">
+                <p>Daily Care</p>
+            </div>
+            <div class="gal-item g6"><img
+                    src="./gallery_imgs/Dental Sealants for Kids_ The Secret Weapon Against School-Age Cavities.jpeg"
+                    alt="">
+                <p>Kids Care</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="queries" class="reveal white">
+        <h2>Queries</h2>
+        <p class="sub">Have any question? Write here</p>
+        <div class="form-box">
+            <form id="myForm"><input type="text" id="qname" placeholder="Your Name" required><input type="email"
+                    placeholder="Your Email" required><textarea placeholder="Your Query..." rows="4"
+                    required></textarea><button class="btn" style="width:100%">Submit Query</button></form>
+        </div>
+    </section>
+    <section id="contact" class="reveal">
+        <h2>About & Contact Us</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>📍 Address</h3>
+                <p>Main Boulevard, Belleville City</p>
+            </div>
+            <div class="card">
+                <h3>📞 Contact</h3>
+                <p>+92 300 1234567<br>+92 21 34567890</p>
+            </div>
+            <div class="card">
+                <h3>✉️ Email</h3>
+                <p>info@bellevilledental.com</p>
+            </div>
+            <div class="card">
+                <h3>🕒 Timings</h3>
+                <p>Mon - Sat: 10 AM - 9 PM</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div>
+            <h3>BELLEVILLE DENTAL</h3>
+            <p style="font-size:14px;color:#E8D5C2">Your Smile, Our Care.</p>
+        </div>
+        <div>
+            <h3>Site Map</h3><a href="#professional">Professional Education</a><a href="#patient">Patient
+                Education</a><a href="#research">Research</a><a href="#products">Products</a><a
+                href="#gallery">Gallery</a>
+        </div>
+        <div>
+            <h3>Quick Links</h3><a href="#smile-lab">Smile Lab</a><a href="#queries">Queries</a><a href="#contact">About
+                Us</a><a href="#contact">Contact Us</a>
+        </div>
+        <div>
+            <h3>Contact</h3>
+            <p style="font-size:14px">info@bellevilledental.com<br>+92 300 1234567</p>
+        </div>
+    </footer>
+    <button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+    <div id="toast">Added!</div>
+    <script src="./func.js"></script>
 </body>
 
 </html>

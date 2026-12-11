@@ -1,0 +1,499 @@
+
+/* ==============================
+   GLOBAL SETTINGS
+============================== */
+
+:root {
+    --primary-color: #0B1F3A;
+    --secondary-color: #163E70;
+    --accent-color: #4A90E2;
+
+    --light-blue: #DCEEFF;
+    --background-color: #F5F9FF;
+    --section-bg: #EAF3FC;
+
+    --text-color: #172B45;
+    --white: #FFFFFF;
+
+    --transition: 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+}
+
+.section-padding {
+    padding: 90px 0;
+}
+
+.section-tag {
+    color: var(--accent-color);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+
+/* ==============================
+   NAVBAR
+============================== */
+
+.navbar {
+    background: var(--primary-color);
+    padding: 15px 0;
+    border-bottom: 3px solid var(--accent-color);
+    border-radius: 0 0 15px 15px;
+      position: sticky;
+   
+}
+
+.logo {
+    color: var(--white) !important;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--accent-color);
+}
+
+.img-logo {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.navbar .nav-link {
+    color: var(--white);
+    font-weight: 500;
+    margin: 0 10px;
+    transition: var(--transition);
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--accent-color);
+}
+
+.appointment-btn {
+    background: var(--accent-color);
+    color: var(--white);
+    padding: 12px 20px;
+    font-weight: 600;
+    border-radius: var(--border-radius);
+    transition: var(--transition);
+}
+
+.appointment-btn:hover {
+    background: var(--light-blue);
+    color: var(--primary-color);
+}
+
+.navbar-toggler {
+    border-color: var(--accent-color);
+}
+.nav-link {
+    position: relative;
+    text-decoration: none;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 3px;
+    background: var(--accent-color);
+    bottom: 0;
+    left: 0;
+    transition: var(--transition);
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.3);
+}
+
+/* ==============================
+   HERO SECTION
+============================== */
+
+.about-hero {
+    min-height: 500px;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(11, 31, 58, 0.95),
+            rgba(22, 62, 112, 0.82)
+        ),
+        url("../images/clinic.jpg");
+
+    background-size: cover;
+    background-position: center;
+    color: var(--white);
+    padding: 100px 0;
+}
+
+.about-hero h1 {
+    font-size: clamp(35px, 5vw, 58px);
+    font-weight: 700;
+    line-height: 1.2;
+    max-width: 750px;
+    margin-bottom: 25px;
+}
+
+.about-hero h1 span {
+    color: var(--accent-color);
+}
+
+.hero-description {
+    max-width: 650px;
+    color: #E1EAF5;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+
+/* ==============================
+   OUR STORY
+============================== */
+
+.our-story {
+    background-color: var(--white);
+}
+
+.story-image {
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+.story-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.story-image:hover img {
+    transform: scale(1.04);
+}
+
+.our-story h2 {
+    color: var(--primary-color);
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.our-story p {
+    color: #58677A;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.text-link {
+    display: inline-block;
+    color: var(--accent-color);
+    font-weight: 600;
+    margin-top: 10px;
+    transition: var(--transition);
+}
+
+.text-link:hover {
+    color: var(--primary-color);
+}
+
+.text-link i {
+    margin-left: 6px;
+}
+
+
+/* ==============================
+   SECTION HEADINGS
+============================== */
+
+.section-heading {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.section-heading h2 {
+    color: var(--primary-color);
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.section-heading > p:last-child {
+    color: #68778A;
+    font-size: 15px;
+}
+
+
+/* ==============================
+   MISSION & VISION
+============================== */
+
+.mission-section {
+    background-color: var(--section-bg);
+}
+
+.mission-card {
+    background-color: var(--white);
+    padding: 40px 35px;
+    border-radius: 14px;
+    border: 1px solid #DCE8F5;
+    transition: var(--transition);
+}
+
+.mission-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(11, 31, 58, 0.10);
+}
+
+.icon-box {
+    width: 65px;
+    height: 65px;
+    background-color: var(--light-blue);
+    color: var(--accent-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.mission-card h3 {
+    color: var(--primary-color);
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.mission-card p {
+    color: #68778A;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+
+/* ==============================
+   WHY CHOOSE US
+============================== */
+
+.why-choose {
+    background-color: var(--white);
+}
+
+.feature-card {
+    background-color: var(--background-color);
+    padding: 35px 20px;
+    border-radius: 12px;
+    border: 1px solid #E0EAF5;
+    transition: var(--transition);
+}
+
+.feature-card:hover {
+    background-color: var(--primary-color);
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(11, 31, 58, 0.12);
+}
+
+.feature-card i {
+    font-size: 35px;
+    color: var(--accent-color);
+    margin-bottom: 22px;
+    transition: var(--transition);
+}
+
+.feature-card h4 {
+    color: var(--primary-color);
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    transition: var(--transition);
+}
+
+.feature-card p {
+    color: #68778A;
+    font-size: 13px;
+    margin-bottom: 0;
+    transition: var(--transition);
+}
+
+.feature-card:hover h4,
+.feature-card:hover p {
+    color: var(--white);
+}
+
+
+/* ==============================
+   CALL TO ACTION
+============================== */
+
+.about-cta {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 85px 0;
+}
+
+.about-cta h2 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.about-cta > .container > p:not(.section-tag) {
+    color: #DCE8F5;
+    font-size: 15px;
+}
+
+
+/* ==============================
+   FOOTER
+============================== */
+
+.footer {
+    background-color: #071629;
+    color: var(--white);
+    padding: 65px 0 25px;
+}
+
+.footer h4 {
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.footer h5 {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.footer p {
+    color: #B9C8D9;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #B9C8D9;
+    font-size: 14px;
+    transition: var(--transition);
+}
+
+.footer-links a:hover {
+    color: var(--accent-color);
+    padding-left: 5px;
+}
+
+.footer i {
+    color: var(--accent-color);
+    margin-right: 8px;
+}
+
+.footer hr {
+    border-color: rgba(255, 255, 255, 0.2);
+    margin: 30px 0 20px;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 991px) {
+
+    .navbar .nav-link {
+        margin: 5px 0;
+    }
+
+    .navbar .appointment-btn {
+        display: inline-block;
+        margin-top: 10px;
+    }
+
+    .about-hero {
+        min-height: 430px;
+    }
+
+    .our-story h2,
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+}
+.logo2{
+    height: 40px;
+}
+
+@media (max-width: 767px) {
+
+    .section-padding {
+        padding: 65px 0;
+    }
+
+    .about-hero {
+        min-height: 400px;
+        padding: 75px 0;
+        text-align: center;
+    }
+
+    .hero-description {
+        margin: 0 auto;
+        font-size: 14px;
+    }
+
+    .about-hero h1 {
+        font-size: 36px;
+    }
+
+    .story-image img {
+        height: 300px;
+    }
+
+    .our-story h2,
+    .section-heading h2,
+    .about-cta h2 {
+        font-size: 28px;
+    }
+
+    .mission-card {
+        padding: 30px 25px;
+    }
+
+    .about-cta {
+        padding: 65px 15px;
+    }
+
+}
+
