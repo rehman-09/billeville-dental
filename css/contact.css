@@ -1,9 +1,4 @@
 
-/* =================================
-   BELLEVILLE DENTAL - CONTACT PAGE
-================================= */
-
-/* ROOT VARIABLES */
 
 :root {
     --primary-color: #0B1F3A;
@@ -21,9 +16,6 @@
     --border-radius: 12px;
 }
 
-/* =================================
-   GENERAL
-================================= */
 
 * {
     box-sizing: border-box;
